@@ -248,3 +248,11 @@ Only Experiment 4 needs an API key. Set `OPENAI_API_KEY` as an environment varia
   - **nDCG@5:** ranking quality relative to a perfect ordering.
 - **Latency:** `time.perf_counter()`, one question at a time, after a discarded warm-up query.
   Model loading and corpus embedding are excluded.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The files in `data/` derived from
+BioASQ (questions and relevance labels) remain under BioASQ's CC BY 2.5 license. The PubMed
+titles and abstracts in `data/corpus.jsonl` come from NCBI/NLM and are subject to
+[NLM's terms](https://www.ncbi.nlm.nih.gov/home/about/policies/); some abstracts may be
+under publisher copyright.
